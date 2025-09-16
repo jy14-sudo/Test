@@ -1,0 +1,19 @@
+# Alle Klassen der Bibliothek tkinter importieren
+from tkinter import *
+
+class Reaction(Frame):
+    def __init__(self, window=None):
+        super().__init__(window)
+        
+        #Erstellen eines Labels zur Textanzeige
+        self.label = Label(self, text="Hallo hier bin ich!")
+        self.label.pack()
+        self.pack()
+
+
+# Erzeugen des Fensters und setzen des Fenster-Titels
+app = Tk()
+app.title("Mein erstes Mal!")
+#Erzeugen unserer App und starten mittels mainloop()
+react = Reaction(app)
+react.mainloop()
